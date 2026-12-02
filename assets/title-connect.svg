@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="LET&#x27;S CONNECT">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#00e7ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e7ff"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#00e7ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+<style>.h{font:800 24px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:4px}</style></defs>
+<rect x="0" y="27" width="359" height="2" fill="url(#l)"/>
+<rect x="641" y="27" width="359" height="2" fill="url(#l)"/>
+<text x="500.0" y="37" text-anchor="middle" class="h" fill="url(#tx)">LET&#x27;S CONNECT</text>
+<circle cy="28" r="3" fill="#00e7ff"><animate attributeName="cx" values="0;359" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></circle>
+<circle cy="28" r="3" fill="#ff4fd8"><animate attributeName="cx" values="1000;641" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
