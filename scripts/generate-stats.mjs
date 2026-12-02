@@ -125,6 +125,15 @@ function streaks(days) {
   return { total, first: sorted[0]?.date, current: { len: cur, from: curFrom, to: cur ? curTo : null }, longest };
 }
 
+const range = (a, b) => {
+  if (!a || !b) return "–";
+  const o = { month: "short", day: "numeric", timeZone: "UTC" };
+  const da = new Date(a + "T00:00:00Z"), db = new Date(b + "T00:00:00Z");
+  const sa = da.toLocaleDateString("en-US", o), sb = db.toLocaleDateString("en-US", o);
+  return da.getUTCFullYear() === db.getUTCFullYear()
+    ? `${sa} – ${sb}, ${db.getUTCFullYear()}`
+    : `${sa} '${String(da.getUTCFullYear()).slice(2)} – ${sb} '${String(db.getUTCFullYear()).slice(2)}`;
+};
 const md = (iso) => (iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "–");
 
 function frame(w, h, title, body, label) {
@@ -189,11 +198,11 @@ function streakCard(d) {
 <path d="M${cx} ${cy - r - 16}c5 6 9 9 9 15a9 9 0 0 1-18 0c0-4 2-6 4-8 0 4 2 6 4 6-2-5 0-9 1-13z" fill="${C.pink}"><animateTransform attributeName="transform" type="scale" values="1 1;1.06 .94;1 1" dur="1.2s" repeatCount="indefinite" additive="sum"/></path>
 <text x="${cx}" y="${cy + 10}" text-anchor="middle" class="big" fill="url(#gl)">${s.current.len}</text>
 <text x="${cx}" y="${cy + r + 30}" text-anchor="middle" class="l" style="fill:${C.cyan};font-weight:700">Current streak</text>
-<text x="${cx}" y="${cy + r + 52}" text-anchor="middle" class="s">${s.current.len ? `${md(s.current.from)} – ${md(s.current.to)}` : "start one today"}</text></g>`;
+<text x="${cx}" y="${cy + r + 52}" text-anchor="middle" class="s">${s.current.len ? range(s.current.from, s.current.to) : "start one today"}</text></g>`;
   const body = `<line x1="165" y1="50" x2="165" y2="200" stroke="${C.border}"/><line x1="330" y1="50" x2="330" y2="200" stroke="${C.border}"/>
 ${col(82.5, fmt(s.total), "Total contributions", `${md(s.first)} – present`, C.violet, 0.2)}
 ${mid}
-${col(412.5, s.longest.len, "Longest streak", s.longest.len ? `${md(s.longest.from)} – ${md(s.longest.to)}` : "–", C.pink, 0.5)}`;
+${col(412.5, s.longest.len, "Longest streak", s.longest.len ? range(s.longest.from, s.longest.to) : "–", C.pink, 0.5)}`;
   return frame(495, 245, "", body, `Contribution streak: ${s.total} total, current ${s.current.len} days, longest ${s.longest.len} days`);
 }
 
