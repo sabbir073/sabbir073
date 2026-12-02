@@ -152,20 +152,20 @@ I'm a certified **Full-Stack Developer & DevOps Engineer** who designs and ships
 
 <div align="center">
 
-<img src="https://github-readme-stats-rho-bice-21.vercel.app/api?username=sabbir073&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e14&title_color=00e7ff&icon_color=a855f7&text_color=c9d1d9&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=sabbir073&theme=tokyonight&hide_border=true&background=0a0e14&ring=00e7ff&fire=ff4fd8&currStreakLabel=00e7ff" height="170" alt="GitHub streak" />
+<img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/stats.svg" width="49%" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/streak.svg" width="49%" alt="Contribution streak" />
 
-<img src="https://github-readme-stats-rho-bice-21.vercel.app/api/top-langs/?username=sabbir073&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e14&title_color=00e7ff&text_color=c9d1d9&langs_count=8" height="150" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/languages.svg" width="99%" alt="Most used languages" />
 
-<br/>
-
-<a href="https://github.com/sabbir073"><img src="https://github-readme-activity-graph.vercel.app/graph?username=sabbir073&bg_color=0a0e14&color=c9d1d9&line=00e7ff&point=ff4fd8&area=true&area_color=a855f7&hide_border=true" width="100%" alt="Contribution activity graph" /></a>
+<img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/activity.svg" width="99%" alt="Contribution activity over the last 60 days" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sabbir073/sabbir073/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sabbir073/sabbir073/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sabbir073/sabbir073/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sabbir073/sabbir073/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/sabbir073/sabbir073/output/snake-dark.svg" width="99%" alt="Snake eating my contribution graph" />
 </picture>
+
+<sub>Cards are generated every 6 hours by <a href=".github/workflows/profile-assets.yml">a GitHub Action</a> in this repo.</sub>
 
 </div>
 
