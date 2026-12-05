@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="245" viewBox="0 0 495 245" role="img" aria-label="Contribution streak: 899 total, current 5 days, longest 12 days">
+<defs>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#00e7ff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".18"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+<style>.t{font:700 17px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:url(#gl)}.l{font:500 13.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#64748b}.v{font:700 15px 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;fill:#c9d1d9}.big{font:800 30px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.s{font:500 12px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#64748b}.f{opacity:0;animation:f .5s ease forwards}@keyframes f{to{opacity:1}}</style>
+</defs>
+<rect x="1" y="1" width="493" height="243" rx="14" fill="#0a0e14" stroke="#1e2a3a" stroke-width="1.5"/>
+<rect x="1" y="1" width="493" height="243" rx="14" fill="url(#glow)"/>
+<rect x="1" y="1" width="493" height="243" rx="14" fill="none" stroke="url(#gl)" stroke-width="1.5" stroke-dasharray="120 1480" pathLength="1600"><animate attributeName="stroke-dashoffset" values="1600;0" dur="8s" repeatCount="indefinite"/></rect>
+
+<line x1="165" y1="50" x2="165" y2="200" stroke="#1e2a3a"/><line x1="330" y1="50" x2="330" y2="200" stroke="#1e2a3a"/>
+<g class="f" style="animation-delay:0.2s">
+<text x="82.5" y="108" text-anchor="middle" class="big" fill="#a78bfa">899</text>
+<text x="82.5" y="140" text-anchor="middle" class="l" style="fill:#c9d1d9">Total contributions</text>
+<text x="82.5" y="162" text-anchor="middle" class="s">Oct 11, 2016 – present</text></g>
+<g class="f" style="animation-delay:.35s">
+<circle cx="247.5" cy="98" r="40" fill="none" stroke="#1e2a3a" stroke-width="6"/>
+<circle cx="247.5" cy="98" r="40" fill="none" stroke="#00e7ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3" transform="rotate(-90 247.5 98)"><animate attributeName="stroke-dashoffset" from="251.3" to="0" begin=".5s" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></circle>
+<path d="M247.5 42c5 6 9 9 9 15a9 9 0 0 1-18 0c0-4 2-6 4-8 0 4 2 6 4 6-2-5 0-9 1-13z" fill="#ff4fd8"><animateTransform attributeName="transform" type="scale" values="1 1;1.06 .94;1 1" dur="1.2s" repeatCount="indefinite" additive="sum"/></path>
+<text x="247.5" y="108" text-anchor="middle" class="big" fill="url(#gl)">5</text>
+<text x="247.5" y="168" text-anchor="middle" class="l" style="fill:#00e7ff;font-weight:700">Current streak</text>
+<text x="247.5" y="190" text-anchor="middle" class="s">Dec 1 – Dec 5, 2026</text></g>
+<g class="f" style="animation-delay:0.5s">
+<text x="412.5" y="108" text-anchor="middle" class="big" fill="#ff4fd8">12</text>
+<text x="412.5" y="140" text-anchor="middle" class="l" style="fill:#c9d1d9">Longest streak</text>
+<text x="412.5" y="162" text-anchor="middle" class="s">Mar 30 – Apr 10, 2026</text></g>
+</svg>
